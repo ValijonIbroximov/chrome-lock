@@ -31,3 +31,7 @@ Muammo haqida [Issues](https://github.com/ValijonIbroximov/chrome-lock/issues) o
 Bu repository Chrome Lock tanituv va yordam sayti uchun; kengaytmaning dasturiy kodi bu yerda mavjud emas. Chrome Lock Google'ning rasmiy mahsuloti emas va operatsion tizim darajasidagi himoya yoki shifrlash o‘rnini bosmaydi.
 
 © VALIJON IBROXIMOV. Kengaytma va sayt uchun litsenziya alohida belgilanadi.
+
+## Maxfiylik / Privacy Policy
+
+- https://valijonibroximov.github.io/chrome-lock/privacy.html (UZ / EN)
